@@ -1,0 +1,1 @@
+x-=global.velo*1.5

@@ -1,0 +1,1 @@
+global.pontos = Obj_contador.contagem
